@@ -1,8 +1,18 @@
 # Arena Desktop 简体中文汉化补丁
 
-[![目标版本](https://img.shields.io/badge/target-Windows%20%7C%20Arena%20Desktop%201.6.0-2563eb?style=flat-square)](https://github.com/Denxer6/Arena-Desktop-1.6.0-Windows/releases/tag/arena-desktop-1.6.0-zh-cn)
-[![发布状态](https://img.shields.io/badge/status-pre--release-f59e0b?style=flat-square)](https://github.com/Denxer6/Arena-Desktop-1.6.0-Windows/releases/tag/arena-desktop-1.6.0-zh-cn)
+[![目标版本](https://img.shields.io/badge/target-Windows%20%7C%20Arena%20Desktop%201.6.0-2563eb?style=flat-square)](https://github.com/mymelina/arena-desktop-1.6.0-zh-cn/releases/tag/arena-desktop-1.6.0-zh-cn)
+[![发布状态](https://img.shields.io/badge/status/pre--release-f59e0b?style=flat-square)](https://github.com/mymelina/arena-desktop-1.6.0-zh-cn/releases/tag/arena-desktop-1.6.0-zh-cn)
 [![非官方社区发布](https://img.shields.io/badge/release-unofficial-6b7280?style=flat-square)](https://github.com/PlayzAe/arena.ai-desktop)
+
+## 快速下载与目录
+
+- **普通用户安装：**[下载 Windows Arena Desktop 1.6.0 汉化补丁 ZIP](https://github.com/mymelina/arena-desktop-1.6.0-zh-cn/releases/download/arena-desktop-1.6.0-zh-cn/Arena-Desktop-1.6.0-zh-CN-Patch.zip)。下载后先核对下方列出的 SHA-256，并按[安装步骤](#安装与使用)操作。
+- **源码/开发归档：**[下载 `create-chinese-patch.zip`](https://github.com/mymelina/arena-desktop-1.6.0-zh-cn/releases/download/arena-desktop-1.6.0-zh-cn/create-chinese-patch.zip)。这是源码和开发资料归档，不是安装补丁，普通用户无需下载。
+- **发布详情：**[GitHub Release（预发布）](https://github.com/mymelina/arena-desktop-1.6.0-zh-cn/releases/tag/arena-desktop-1.6.0-zh-cn) · [项目仓库](https://github.com/mymelina/arena-desktop-1.6.0-zh-cn)。
+
+> **适用版本：**仅面向 Windows Arena Desktop 1.6.0 的指定构建；原版 `Arena-Desktop.exe` 必须与补丁记录的 SHA-256 完全一致。其他版本未经验证。此补丁会改写应用可执行文件，使用前请阅读[安全与风险说明](#安全系统要求与已知限制)。
+
+**目录：**[版本与适用范围](#版本与适用范围) · [发布文件与校验](#发布文件) · [安装与使用](#安装与使用) · [还原](#还原) · [安全与限制](#安全系统要求与已知限制) · [许可证与上游致谢](#许可证与归属)
 
 <p align="center">
   <img src="assets/screenshots/arena-zh-cn.png" alt="Arena Desktop 简体中文界面截图，由用户提供" width="1000">
@@ -48,7 +58,7 @@ flowchart LR
 | 文件 | 用途与已知内容 |
 | --- | --- |
 | [`Arena-Desktop-1.6.0-zh-CN-Patch.zip`](releases/arena-desktop-zh-CN/Arena-Desktop-1.6.0-zh-CN-Patch.zip) | 可供用户手动解压的补丁包，包含 `Install.cmd`、`Restore.cmd`、`Arena-Patch.ps1`、`patch.json` 及二进制资源。 |
-| [`create-chinese-patch.zip`](releases/arena-desktop-zh-CN/create-chinese-patch.zip) | 随附的源码/开发归档，原 ZIP 未改动。归档中包含其自身的 `arena-desktop/LICENSE` 和 README，也包含 `.venv`、`.pytest_cache` 项；本仓库未解压这些文件或将其作为独立文件提交。归档内容没有在本仓库重新构建或测试。 |
+| [`create-chinese-patch.zip`](releases/arena-desktop-zh-CN/create-chinese-patch.zip) | 随附的源码/开发归档，原 ZIP 未改动。它不是普通用户安装补丁；归档中包含其自身的 `arena-desktop/LICENSE` 和 README，也包含 `.venv`、`.pytest_cache` 项；本仓库未解压这些文件或将其作为独立文件提交。归档内容没有在本仓库重新构建或测试。 |
 
 ### SHA-256 校验
 
@@ -143,7 +153,7 @@ Arena Desktop 名称、相关商标和上游项目内容仍归各自权利人所
 
 ## 贡献与反馈
 
-欢迎通过本仓库的 [Issues](https://github.com/Denxer6/Arena-Desktop-1.6.0-Windows/issues) 报告文档错误、哈希不匹配或可复现的问题。请勿在公开 issue 中贴出账号 Cookie、令牌、个人文件、日志中的敏感信息或其他凭据。翻译、补丁逻辑和上游应用本身的问题也可分别向[上游项目](https://github.com/PlayzAe/arena.ai-desktop/issues)反馈。
+欢迎通过本仓库的 [Issues](https://github.com/mymelina/arena-desktop-1.6.0-zh-cn/issues) 报告文档错误、哈希不匹配或可复现的问题。请勿在公开 issue 中贴出账号 Cookie、令牌、个人文件、日志中的敏感信息或其他凭据。翻译、补丁逻辑和上游应用本身的问题也可分别向[上游项目](https://github.com/PlayzAe/arena.ai-desktop/issues)反馈。
 
 提交问题时请说明 Windows 版本、Arena Desktop 版本、使用的 ZIP 文件名以及复现步骤；不要为了收集信息而运行尚未审阅的补丁。此仓库不作持续维护、响应时限或未来版本兼容承诺。
 
